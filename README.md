@@ -1,1 +1,1 @@
-# ai-attendance-project-app
+# AI-attendance-project-app
